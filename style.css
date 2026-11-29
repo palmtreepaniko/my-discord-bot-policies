@@ -338,9 +338,9 @@ footer {
 /* ---------- cosmopings shared visual system ---------- */
 
 :root {
-  --font-display: "Manrope", sans-serif;
-  --font-body: "Manrope", sans-serif;
-  --font-mono: "DM Mono", monospace;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "JetBrains Mono", Menlo, monospace;
   --bg: #100e19;
   --surface: #171422;
   --panel: #171422;
