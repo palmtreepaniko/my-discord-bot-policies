@@ -1,331 +1,147 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Terms of Service for CosmoPings, a Discord bot for livestream, premiere, and cover release notifications.">
-    <title>Terms of Service | CosmoPings</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
-
-<style>
-  :root {
-    --font-display: "Fraunces", Georgia, "Times New Roman", serif;
-    --font-body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-    --font-mono: ui-monospace, "JetBrains Mono", Menlo, monospace;
-
-    --bg: #0b1020;
-    --surface: #151a2d;
-    --rule: #292f49;
-    --ink: #e5e7eb;
-    --ink-soft: #c4c8d6;
-    --ink-mute: #9ca3af;
-    --accent: #c4b5fd;
-    --link: #a5b4fc;
-  }
-
-  * { box-sizing: border-box; }
-
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: var(--font-body);
-    font-size: 1.0625rem;
-    line-height: 1.65;
-    letter-spacing: 0.005em;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-  }
-
-  header {
-    padding: 64px 20px 56px;
-    text-align: center;
-    background: linear-gradient(135deg, #171b38, #30245c);
-    border-bottom: 1px solid #39365e;
-  }
-
-  header p {
-    margin: 0 0 14px;
-    font-size: 0.8125rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--accent);
-  }
-
-  header h1 {
-    margin: 0;
-    font-family: var(--font-display);
-    font-size: clamp(2.5rem, 6vw, 3.75rem);
-    font-weight: 600;
-    line-height: 1.02;
-    letter-spacing: -0.025em;
-    color: #f3f0ff;
-  }
-
-  main {
-    max-width: 42rem;            /* ~70 characters per line */
-    margin: 48px auto;
-    padding: 48px 40px;
-    background: var(--surface);
-    border: 1px solid var(--rule);
-    border-radius: 16px;
-  }
-
-  .updated {
-    margin: 0 0 8px;
-    padding: 12px 16px;
-    background: #202641;
-    border-radius: 8px;
-    font-size: 0.8125rem;
-    letter-spacing: 0.02em;
-    color: var(--ink-soft);
-    font-variant-numeric: tabular-nums;
-  }
-
-  h2 {
-    margin: 2.5em 0 0.5em;
-    font-family: var(--font-display);
-    font-size: 1.5625rem;
-    font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -0.01em;
-    color: var(--accent);
-  }
-
-  h3 {
-    margin: 1.8em 0 0.4em;
-    font-size: 1.25rem;
-    font-weight: 600;
-    line-height: 1.3;
-    letter-spacing: -0.005em;
-    color: var(--ink);
-  }
-
-  p, li { color: var(--ink-soft); }
-  p { margin: 0 0 1em; }
-  ul { margin: 0 0 1.2em; padding-left: 1.25em; }
-  li { margin-bottom: 0.4em; }
-  li::marker { color: var(--accent); }
-
-  a {
-    color: var(--link);
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 0.2em;
-  }
-  a:hover { color: #fff; }
-
-  code {
-    font-family: var(--font-mono);
-    font-size: 0.9em;
-    padding: 0.1em 0.35em;
-    background: #202641;
-    border-radius: 4px;
-  }
-
-  .btn {
-    display: inline-block;
-    padding: 0.8em 1.3em;
-    font-family: var(--font-body);
-    font-size: 0.9375rem;
-    font-weight: 600;
-    line-height: 1;
-    letter-spacing: 0.01em;
-    color: #0b1020;
-    background: var(--accent);
-    border-radius: 999px;
-    text-decoration: none;
-  }
-
-  footer {
-    padding: 28px 15px 40px;
-    text-align: center;
-    font-size: 0.8125rem;
-    font-weight: 500;
-    letter-spacing: 0.02em;
-    color: var(--ink-mute);
-  }
-
-  @media (max-width: 600px) {
-    main { margin: 24px 12px; padding: 28px 22px; }
-    header { padding: 48px 20px 40px; }
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Terms of Service for CosmoPings, a Discord bot for livestream, premiere, and cover release notifications.">
+  <title>Terms of Service | CosmoPings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-<header>
-    <h1>cosmopings</h1>
-    <p>Terms of Service</p>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="#top">cosmopings<span>.</span></a>
+    <nav aria-label="Legal">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html" aria-current="page">Terms</a>
+    </nav>
+  </div>
 </header>
 
-<main>
-    <p class="updated">
-        <strong>Last updated:</strong> October 20, 2026
-    </p>
+<div class="doc-head" id="top">
+  <p class="eyebrow">Legal</p>
+  <h1 class="doc-title">Terms of Service</h1>
+  <p class="meta">Last updated October 20, 2026</p>
+</div>
 
-    <p>
-        Welcome to cosmopings! These Terms of Service govern your use of
-        cosmopings, a Discord bot operated by palmtreepanik.
-        By using the bot, you agree to these terms.
-    </p>
+<div class="layout">
 
-    <h2>1. About cosmopings</h2>
+  <aside class="rail" aria-label="On this page">
+    <p class="rail-label">On this page</p>
+    <ol>
+      <li><a href="#about" data-n="01">About CosmoPings</a></li>
+      <li><a href="#acceptable" data-n="02">Acceptable use</a></li>
+      <li><a href="#availability" data-n="03">Availability and changes</a></li>
+      <li><a href="#third-party" data-n="04">Third-party services</a></li>
+      <li><a href="#ip" data-n="05">Intellectual property</a></li>
+      <li><a href="#liability" data-n="06">Disclaimer and liability</a></li>
+      <li><a href="#termination" data-n="07">Termination</a></li>
+      <li><a href="#changes" data-n="08">Changes to these terms</a></li>
+      <li><a href="#contact" data-n="09">Contact</a></li>
+    </ol>
+  </aside>
 
-    <p>
-        cosmopings is a Discord bot that provides notifications and reminders
-        about scheduled livestreams, premieres, and cover releases, including
-        announcements related to MIRA.
-    </p>
+  <main class="doc">
 
-    <p>
-        The bot may use publicly available video and scheduling information
-        to help deliver notifications to configured Discord channels.
-    </p>
+    <div class="summary">
+      <h2>Key rules</h2>
+      <ul>
+        <li>Use the bot lawfully, and follow Discord's Terms and Community Guidelines.</li>
+        <li>Don't try to exploit, disrupt, or access the bot or its data without permission.</li>
+        <li>The bot is provided as available. Notifications may occasionally be late, wrong, or missing.</li>
+        <li>Access may be restricted for abuse, security issues, or violations of these terms.</li>
+      </ul>
+    </div>
 
-    <h2>2. Acceptable Use</h2>
+    <section id="about">
+      <p class="sec-num">01</p>
+      <h2><a class="anchor" href="#about">About CosmoPings</a></h2>
+      <p>Welcome to CosmoPings! These Terms of Service govern your use of CosmoPings, a Discord bot operated by palmtreepanik. By using the bot, you agree to these terms.</p>
+      <p>CosmoPings is a Discord bot that provides notifications and reminders about scheduled livestreams, premieres, and cover releases, including announcements related to MIRA.</p>
+      <p>The bot may use publicly available video and scheduling information to help deliver notifications to configured Discord channels.</p>
+    </section>
 
-    <p>When using cosmopings, you agree not to:</p>
-
-    <ul>
+    <section id="acceptable">
+      <p class="sec-num">02</p>
+      <h2><a class="anchor" href="#acceptable">Acceptable use</a></h2>
+      <p>When using CosmoPings, you agree not to:</p>
+      <ul>
         <li>Use the bot for unlawful purposes.</li>
         <li>Attempt to exploit, disrupt, or interfere with the bot's operation.</li>
         <li>Abuse the bot or intentionally interfere with its functionality.</li>
         <li>Use the bot in ways that violate Discord's Terms of Service or Community Guidelines.</li>
         <li>Attempt to gain unauthorized access to the bot, its systems, or its data.</li>
-    </ul>
+      </ul>
+      <p>Access to the bot may be restricted if its use threatens its operation or violates these terms.</p>
+    </section>
 
-    <p>
-        Access to the bot may be restricted if its use threatens its operation
-        or violates these terms.
-    </p>
+    <section id="availability">
+      <p class="sec-num">03</p>
+      <h2><a class="anchor" href="#availability">Availability and changes</a></h2>
+      <p>CosmoPings is provided on an "as available" basis. Continuous, uninterrupted, or error-free operation is not guaranteed.</p>
+      <p>Notifications may occasionally be delayed, inaccurate, duplicated, or unavailable due to technical issues, external services, or changes to livestream and premiere schedules.</p>
+      <p>Features may be modified, suspended, or discontinued at any time. The developer is not obligated to provide advance notice of every change or interruption.</p>
+    </section>
 
-    <h2>3. Availability and Changes</h2>
+    <section id="third-party">
+      <p class="sec-num">04</p>
+      <h2><a class="anchor" href="#third-party">Third-party services</a></h2>
+      <p>CosmoPings operates through Discord and may rely on publicly available information from YouTube or other external services.</p>
+      <p>These third-party services are subject to their own terms, policies, and availability. The developer does not control external platforms and is not responsible for changes or outages originating from them.</p>
+      <p>Your use of Discord remains subject to <a href="https://discord.com/terms" target="_blank" rel="noopener noreferrer">Discord's Terms of Service</a> and <a href="https://discord.com/guidelines" target="_blank" rel="noopener noreferrer">Community Guidelines</a>.</p>
+    </section>
 
-    <p>
-        cosmopings is provided on an "as available" basis. Continuous,
-        uninterrupted, or error-free operation is not guaranteed.
-    </p>
+    <section id="ip">
+      <p class="sec-num">05</p>
+      <h2><a class="anchor" href="#ip">Intellectual property</a></h2>
+      <p>CosmoPings' name, code, and original materials belong to their respective owners, where applicable. You may not claim ownership of the developer's original work or use it in an unauthorized manner.</p>
+      <p>YouTube videos, music, artwork, names, and other third-party content remain the property of their respective rights holders. CosmoPings does not claim ownership of content it references in notifications.</p>
+    </section>
 
-    <p>
-        Notifications may occasionally be delayed, inaccurate, duplicated,
-        or unavailable due to technical issues, external services, or changes
-        to livestream and premiere schedules.
-    </p>
+    <section id="liability">
+      <p class="sec-num">06</p>
+      <h2><a class="anchor" href="#liability">Disclaimer and limitation of liability</a></h2>
+      <p>CosmoPings is provided without guarantees that notifications will always be accurate, timely, or delivered successfully.</p>
+      <p>To the extent permitted by applicable law, the developer is not liable for losses or damages arising from interruptions, missed notifications, incorrect schedules, or the unavailability of third-party services.</p>
+      <p>Nothing in these terms excludes liability where doing so would be unlawful under applicable law.</p>
+    </section>
 
-    <p>
-        Features may be modified, suspended, or discontinued at any time.
-        The developer is not obligated to provide advance notice of every
-        change or interruption.
-    </p>
+    <section id="termination">
+      <p class="sec-num">07</p>
+      <h2><a class="anchor" href="#termination">Termination</a></h2>
+      <p>The developer may restrict or discontinue access to CosmoPings if necessary, including in response to abuse, security issues, or violations of these terms.</p>
+      <p>You may stop using the bot at any time.</p>
+    </section>
 
-    <h2>4. Third-Party Services</h2>
+    <section id="changes">
+      <p class="sec-num">08</p>
+      <h2><a class="anchor" href="#changes">Changes to these terms</a></h2>
+      <p>These Terms of Service may be updated as CosmoPings evolves. Updated terms will be published on this page with a revised date. Continued use of the bot after changes take effect constitutes acceptance of the updated terms, to the extent permitted by law.</p>
+    </section>
 
-    <p>
-        cosmopings operates through Discord and may rely on publicly available
-        information from YouTube or other external services.
-    </p>
+    <section id="contact">
+      <p class="sec-num">09</p>
+      <h2><a class="anchor" href="#contact">Contact</a></h2>
+      <p>If you have questions about these Terms of Service, contact the developer using the information below.</p>
+    </section>
 
-    <p>
-        These third-party services are subject to their own terms, policies,
-        and availability. The developer does not control external platforms
-        and is not responsible for changes or outages originating from them.
-    </p>
+    <div class="contact">
+      <dl>
+        <dt>Bot</dt><dd>CosmoPings</dd>
+        <dt>Developer</dt><dd>palmtreepanik</dd>
+        <dt>Email</dt><dd><a href="mailto:molkaka881@gmail.com">molkaka881@gmail.com</a></dd>
+      </dl>
+      <a class="btn" href="privacy.html">Read the privacy policy</a>
+    </div>
 
-    <p>
-        Your use of Discord remains subject to
-        <a href="https://discord.com/terms"
-           target="_blank" rel="noopener noreferrer">
-            Discord's Terms of Service
-        </a>
-        and
-        <a href="https://discord.com/guidelines"
-           target="_blank" rel="noopener noreferrer">
-            Community Guidelines
-        </a>.
-    </p>
-
-    <h2>5. Intellectual Property</h2>
-
-    <p>
-        cosmopings' name, code, and original materials belong to their
-        respective owners, where applicable. You may not claim ownership
-        of the developer's original work or use it in an unauthorized manner.
-    </p>
-
-    <p>
-        YouTube videos, music, artwork, names, and other third-party content
-        remain the property of their respective rights holders. cosmopings
-        does not claim ownership of content it references in notifications.
-    </p>
-
-    <h2>6. Disclaimer and Limitation of Liability</h2>
-
-    <p>
-        cosmopings is provided without guarantees that notifications will
-        always be accurate, timely, or delivered successfully.
-    </p>
-
-    <p>
-        To the extent permitted by applicable law, the developer is not liable
-        for losses or damages arising from interruptions, missed notifications,
-        incorrect schedules, or the unavailability of third-party services.
-    </p>
-
-    <p>
-        Nothing in these terms excludes liability where doing so would be
-        unlawful under applicable law.
-    </p>
-
-    <h2>7. Termination</h2>
-
-    <p>
-        The developer may restrict or discontinue access to cosmopings if
-        necessary, including in response to abuse, security issues, or
-        violations of these terms.
-    </p>
-
-    <p>
-        You may stop using the bot at any time.
-    </p>
-
-    <h2>8. Changes to These Terms</h2>
-
-    <p>
-        These Terms of Service may be updated as cosmopings evolves.
-        Updated terms will be published on this page with a revised date.
-        Continued use of the bot after changes take effect constitutes
-        acceptance of the updated terms, to the extent permitted by law.
-    </p>
-
-    <h2>9. Contact</h2>
-
-    <p>
-        If you have questions about these Terms of Service, contact the
-        developer using the information below.
-    </p>
-
-    <ul>
-        <li><strong>Bot:</strong> cosmopings</li>
-        <li><strong>Developer:</strong> palmtreepanik</li>
-        <li>
-            <strong>Email:</strong>
-            <a href="mailto:molkaka881@gmail.com">
-                molkaka881@gmail.com
-            </a>
-        </li>
-    </ul>
-
-</main>
+  </main>
+</div>
 
 <footer>
-    &copy; 2026 cosmopings. All rights reserved.
+  &copy; 2026 CosmoPings. All rights reserved.
 </footer>
 
 </body>
