@@ -1,336 +1,147 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Privacy Policy for CosmoPings, a Discord bot that sends livestream, premiere, and cover release notifications and reminders.">
-    <title>Privacy Policy | CosmoPings</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
-
-<style>
-  :root {
-    --font-display: "Fraunces", Georgia, "Times New Roman", serif;
-    --font-body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-    --font-mono: ui-monospace, "JetBrains Mono", Menlo, monospace;
-
-    --bg: #0b1020;
-    --surface: #151a2d;
-    --rule: #292f49;
-    --ink: #e5e7eb;
-    --ink-soft: #c4c8d6;
-    --ink-mute: #9ca3af;
-    --accent: #c4b5fd;
-    --link: #a5b4fc;
-  }
-
-  * { box-sizing: border-box; }
-
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: var(--font-body);
-    font-size: 1.0625rem;
-    line-height: 1.65;
-    letter-spacing: 0.005em;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-  }
-
-  header {
-    padding: 64px 20px 56px;
-    text-align: center;
-    background: linear-gradient(135deg, #171b38, #30245c);
-    border-bottom: 1px solid #39365e;
-  }
-
-  header p {
-    margin: 0 0 14px;
-    font-size: 0.8125rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--accent);
-  }
-
-  header h1 {
-    margin: 0;
-    font-family: var(--font-display);
-    font-size: clamp(2.5rem, 6vw, 3.75rem);
-    font-weight: 600;
-    line-height: 1.02;
-    letter-spacing: -0.025em;
-    color: #f3f0ff;
-  }
-
-  main {
-    max-width: 42rem;            /* ~70 characters per line */
-    margin: 48px auto;
-    padding: 48px 40px;
-    background: var(--surface);
-    border: 1px solid var(--rule);
-    border-radius: 16px;
-  }
-
-  .updated {
-    margin: 0 0 8px;
-    padding: 12px 16px;
-    background: #202641;
-    border-radius: 8px;
-    font-size: 0.8125rem;
-    letter-spacing: 0.02em;
-    color: var(--ink-soft);
-    font-variant-numeric: tabular-nums;
-  }
-
-  h2 {
-    margin: 2.5em 0 0.5em;
-    font-family: var(--font-display);
-    font-size: 1.5625rem;
-    font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -0.01em;
-    color: var(--accent);
-  }
-
-  h3 {
-    margin: 1.8em 0 0.4em;
-    font-size: 1.25rem;
-    font-weight: 600;
-    line-height: 1.3;
-    letter-spacing: -0.005em;
-    color: var(--ink);
-  }
-
-  p, li { color: var(--ink-soft); }
-  p { margin: 0 0 1em; }
-  ul { margin: 0 0 1.2em; padding-left: 1.25em; }
-  li { margin-bottom: 0.4em; }
-  li::marker { color: var(--accent); }
-
-  a {
-    color: var(--link);
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 0.2em;
-  }
-  a:hover { color: #fff; }
-
-  code {
-    font-family: var(--font-mono);
-    font-size: 0.9em;
-    padding: 0.1em 0.35em;
-    background: #202641;
-    border-radius: 4px;
-  }
-
-  .btn {
-    display: inline-block;
-    padding: 0.8em 1.3em;
-    font-family: var(--font-body);
-    font-size: 0.9375rem;
-    font-weight: 600;
-    line-height: 1;
-    letter-spacing: 0.01em;
-    color: #0b1020;
-    background: var(--accent);
-    border-radius: 999px;
-    text-decoration: none;
-  }
-
-  footer {
-    padding: 28px 15px 40px;
-    text-align: center;
-    font-size: 0.8125rem;
-    font-weight: 500;
-    letter-spacing: 0.02em;
-    color: var(--ink-mute);
-  }
-
-  @media (max-width: 600px) {
-    main { margin: 24px 12px; padding: 28px 22px; }
-    header { padding: 48px 20px 40px; }
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for CosmoPings, a Discord bot that sends livestream, premiere, and cover release notifications and reminders.">
+  <title>Privacy Policy | Cosmopings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-<header>
-    <h1>cosmopings</h1>
-    <p>Privacy Policy</p>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="#top">cosmopings<span>.</span></a>
+    <nav aria-label="Legal">
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
 </header>
 
-<main>
-    <p class="updated">
-        <strong>Last updated:</strong> October 20, 2026
-    </p>
+<div class="doc-head" id="top">
+  <p class="eyebrow">Legal</p>
+  <h1 class="doc-title">Privacy Policy</h1>
+  <p class="meta">Last updated October 20, 2026</p>
+</div>
 
-    <p>
-        Welcome to cosmopings! This Privacy Policy explains how cosmopings
-        handles information when you use our Discord bot.
-    </p>
+<div class="layout">
 
-    <p>
-        cosmopings is a Discord bot designed to send notifications and
-        reminders about scheduled livestreams, premieres, and cover releases.
-    </p>
+  <aside class="rail" aria-label="On this page">
+    <p class="rail-label">On this page</p>
+    <ol>
+      <li><a href="#collect" data-n="01">Information we collect</a></li>
+      <li><a href="#use" data-n="02">How we use it</a></li>
+      <li><a href="#sharing" data-n="03">Sharing and third parties</a></li>
+      <li><a href="#retention" data-n="04">Retention and deletion</a></li>
+      <li><a href="#security" data-n="05">Security</a></li>
+      <li><a href="#children" data-n="06">Children's privacy</a></li>
+      <li><a href="#changes" data-n="07">Changes</a></li>
+      <li><a href="#contact" data-n="08">Contact</a></li>
+    </ol>
+  </aside>
 
-    <h2>1. Information We Collect</h2>
+  <main class="doc">
 
-    <p>
-        cosmopings processes and stores information needed to schedule and
-        deliver notifications. Depending on how the bot is configured and used,
-        this may include:
-    </p>
+    <div class="summary">
+      <h2>The short version</h2>
+      <ul>
+        <li>We store video IDs, schedule times (in UTC), Discord channel IDs, and notification records.</li>
+        <li>We don't collect passwords, payment details, or private messages.</li>
+        <li>We don't sell data or use it for targeted advertising.</li>
+        <li>To ask for deletion, email the developer using the button at the bottom of this page.</li>
+      </ul>
+    </div>
 
-    <ul>
-        <li>
-            <strong>Video information:</strong> YouTube video IDs associated
-            with livestreams, premieres, or cover releases.
-        </li>
-        <li>
-            <strong>Schedule information:</strong> Dates and times associated
-            with scheduled notifications, including times stored in UTC
-            (Coordinated Universal Time).
-        </li>
-        <li>
-            <strong>Discord channel IDs:</strong> Identifiers used to determine
-            which Discord channel should receive a notification.
-        </li>
-        <li>
-            <strong>Notification records:</strong> Video IDs and related
-            status information used to track notifications that have already
-            been sent and prevent duplicate announcements.
-        </li>
-    </ul>
+    <section id="collect">
+      <p class="sec-num">01</p>
+      <h2><a class="anchor" href="#collect">Information we collect</a></h2>
+      <p>CosmoPings processes and stores information needed to schedule and deliver notifications. Depending on how the bot is configured and used, this may include:</p>
+      <ul>
+        <li><strong>Video information:</strong> YouTube video IDs associated with livestreams, premieres, or cover releases.</li>
+        <li><strong>Schedule information:</strong> Dates and times associated with scheduled notifications, including times stored in UTC (Coordinated Universal Time).</li>
+        <li><strong>Discord channel IDs:</strong> Identifiers used to determine which Discord channel should receive a notification.</li>
+        <li><strong>Notification records:</strong> Video IDs and related status information used to track notifications that have already been sent and prevent duplicate announcements.</li>
+      </ul>
+      <p>The bot may store scheduling and notification records in local JSON files, including <code>scheduled.json</code> and <code>posted.json</code>.</p>
+      <p>CosmoPings may access publicly available video or premiere information to schedule notifications. The bot is not intended to collect passwords, payment details, or private messages.</p>
+    </section>
 
-    <p>
-        The bot may store scheduling and notification records in local JSON
-        files, including <code>scheduled.json</code> and
-        <code>posted.json</code>.
-    </p>
-
-    <p>
-        cosmopings may access publicly available video or premiere information
-        to schedule notifications. The bot is not intended to collect
-        passwords, payment details, or private messages.
-    </p>
-
-    <h2>2. How We Use Information</h2>
-
-    <p>Information is used to operate cosmopings' notification features, including:</p>
-
-    <ul>
+    <section id="use">
+      <p class="sec-num">02</p>
+      <h2><a class="anchor" href="#use">How we use information</a></h2>
+      <p>Information is used to operate CosmoPings' notification features, including:</p>
+      <ul>
         <li>Tracking scheduled livestreams, premieres, and cover releases.</li>
         <li>Determining when notifications should be sent.</li>
         <li>Sending announcements to the configured Discord channels.</li>
         <li>Preventing duplicate notifications.</li>
         <li>Maintaining and updating scheduling records.</li>
         <li>Troubleshooting and maintaining the bot when necessary.</li>
-    </ul>
+      </ul>
+      <p>CosmoPings does not sell personal information or use the information described in this policy for targeted advertising.</p>
+    </section>
 
-    <p>
-        cosmopings does not sell personal information or use the information
-        described in this policy for targeted advertising.
-    </p>
+    <section id="sharing">
+      <p class="sec-num">03</p>
+      <h2><a class="anchor" href="#sharing">Data sharing and third-party services</a></h2>
+      <p>CosmoPings uses Discord to deliver messages and may use YouTube or other relevant services to obtain publicly available video and scheduling information.</p>
+      <p>These services may process information according to their own privacy policies and terms. Please review the relevant policies of Discord and Google/YouTube for more information about their data practices.</p>
+      <ul>
+        <li><a href="https://discord.com/privacy" target="_blank" rel="noopener noreferrer">Discord Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      </ul>
+    </section>
 
-    <h2>3. Data Sharing and Third-Party Services</h2>
+    <section id="retention">
+      <p class="sec-num">04</p>
+      <h2><a class="anchor" href="#retention">Data retention and deletion</a></h2>
+      <p>Scheduling information and notification records may be retained for as long as they are needed to operate the bot and prevent duplicate notifications.</p>
+      <p>These records may be updated, removed, or reset during normal maintenance or when they are no longer needed.</p>
+      <p>If you have questions about information handled by CosmoPings or wish to request the deletion of information associated with your use of the bot, please contact the developer using the details below.</p>
+    </section>
 
-    <p>
-        cosmopings uses Discord to deliver messages and may use YouTube or
-        other relevant services to obtain publicly available video and
-        scheduling information.
-    </p>
+    <section id="security">
+      <p class="sec-num">05</p>
+      <h2><a class="anchor" href="#security">Data security</a></h2>
+      <p>Reasonable measures are taken to protect the information used by CosmoPings. However, no method of electronic storage or transmission can be guaranteed to be completely secure.</p>
+    </section>
 
-    <p>
-        These services may process information according to their own privacy
-        policies and terms. Please review the relevant policies of Discord
-        and Google/YouTube for more information about their data practices.
-    </p>
+    <section id="children">
+      <p class="sec-num">06</p>
+      <h2><a class="anchor" href="#children">Children's privacy</a></h2>
+      <p>CosmoPings is a general-purpose Discord notification bot and is not designed to collect personal information from children. Users should use Discord and the bot in accordance with applicable age requirements and Discord's own terms.</p>
+    </section>
 
-    <ul>
-        <li>
-            <a href="https://discord.com/privacy"
-               target="_blank" rel="noopener noreferrer">
-                Discord Privacy Policy
-            </a>
-        </li>
-        <li>
-            <a href="https://policies.google.com/privacy"
-               target="_blank" rel="noopener noreferrer">
-                Google Privacy Policy
-            </a>
-        </li>
-    </ul>
+    <section id="changes">
+      <p class="sec-num">07</p>
+      <h2><a class="anchor" href="#changes">Changes to this policy</a></h2>
+      <p>This Privacy Policy may be updated if CosmoPings' features or information-handling practices change. Any revised version will be published on this page with an updated revision date.</p>
+    </section>
 
-    <h2>4. Data Retention and Deletion</h2>
+    <section id="contact">
+      <p class="sec-num">08</p>
+      <h2><a class="anchor" href="#contact">Contact</a></h2>
+      <p>If you have questions about this Privacy Policy, data handling, or deletion requests, you can contact the developer:</p>
+    </section>
 
-    <p>
-        Scheduling information and notification records may be retained for
-        as long as they are needed to operate the bot and prevent duplicate
-        notifications.
-    </p>
+    <div class="contact">
+      <dl>
+        <dt>Bot</dt><dd>CosmoPings</dd>
+        <dt>Developer</dt><dd>palmtreepanik</dd>
+        <dt>Email</dt><dd><a href="mailto:molkaka881@gmail.com">molkaka881@gmail.com</a></dd>
+      </dl>
+      <a class="btn" href="mailto:molkaka881@gmail.com?subject=CosmoPings%20data%20deletion%20request">Request data deletion</a>
+      <p class="btn-note">Include the Discord server or channel ID involved, so the request can be matched to the right records.</p>
+    </div>
 
-    <p>
-        These records may be updated, removed, or reset during normal
-        maintenance or when they are no longer needed.
-    </p>
-
-    <p>
-        If you have questions about information handled by cosmopings or wish
-        to request the deletion of information associated with your use of the
-        bot, please contact the developer using the contact details below.
-    </p>
-
-    <h2>5. Data Security</h2>
-
-    <p>
-        Reasonable measures are taken to protect the information used by
-        cosmopings. However, no method of electronic storage or transmission
-        can be guaranteed to be completely secure.
-    </p>
-
-    <h2>6. Children's Privacy</h2>
-
-    <p>
-        cosmopings is a general-purpose Discord notification bot and is not
-        designed to collect personal information from children. Users should
-        use Discord and the bot in accordance with applicable age requirements
-        and Discord's own terms.
-    </p>
-
-    <h2>7. Changes to This Policy</h2>
-
-    <p>
-        This Privacy Policy may be updated if cosmopings' features or
-        information-handling practices change. Any revised version will be
-        published on this page with an updated revision date.
-    </p>
-
-    <h2>8. Contact</h2>
-
-    <p>
-        If you have questions about this Privacy Policy, data handling, or
-        deletion requests, you can contact the developer:
-    </p>
-
-    <ul>
-        <li><strong>Bot name:</strong> CosmoPings</li>
-        <li><strong>Developer:</strong> palmtreepanik</li>
-        <li><strong>Contact:</strong> <a href="mailto:molkaka881@gmail.com">
-                molkaka881@gmail.com
-            </a></li>
-    </ul>
-
-</main>
+  </main>
+</div>
 
 <footer>
-    &copy; 2026 cosmopings. All rights reserved.
+  &copy; 2026 CosmoPings. All rights reserved.
 </footer>
 
 </body>
